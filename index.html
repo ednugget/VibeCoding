@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drumkit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="drumkit" data-node-id="1:2">
+      <section class="waveform-visualizer" data-node-id="1:3" aria-label="Waveform visualizer"></section>
+
+      <section class="instrument-pads" data-node-id="1:4" aria-label="Instrument pads">
+        <div class="instrument-row" data-node-id="1:5">
+          <h2 class="instrument-title" data-node-id="1:6">Kick + Snare</h2>
+          <div class="buttons" data-node-id="1:7">
+            <button class="drum-button" data-node-id="1:8" data-key="A" data-sound="kick" aria-label="Kick pad (A)"></button>
+            <button class="drum-button" data-node-id="1:9" data-key="S" data-sound="snare" aria-label="Snare pad (S)"></button>
+          </div>
+        </div>
+
+        <div class="instrument-row" data-node-id="1:10">
+          <h2 class="instrument-title" data-node-id="1:11">Toms</h2>
+          <div class="buttons" data-node-id="1:12">
+            <button class="drum-button" data-node-id="1:13" data-key="D" data-sound="tom-low" aria-label="Low tom pad (D)"></button>
+            <button class="drum-button" data-node-id="1:14" data-key="F" data-sound="tom-high" aria-label="High tom pad (F)"></button>
+          </div>
+        </div>
+
+        <div class="instrument-row" data-node-id="1:15">
+          <h2 class="instrument-title" data-node-id="1:16">Hats</h2>
+          <div class="buttons" data-node-id="1:17">
+            <button class="drum-button" data-node-id="1:18" data-key="G" data-sound="hat-closed" aria-label="Closed hat pad (G)"></button>
+            <button class="drum-button" data-node-id="1:19" data-key="H" data-sound="hat-open" aria-label="Open hat pad (H)"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
